@@ -12,6 +12,7 @@ LEFTovers = [
     ("your roommate's labeled pad thai", "while reading the label out loud", "the cat"),
     ("three cold dumplings from Sunday", "dipped in someone else's chili oil", "dad"),
     ("the good cheese for guests", "sliced with the butter knife", "the cleaning lady"),
+    ("your dad's labeled leftovers", "standing in my light like a raccoon", "your sister"),
 ]
 OPENERS = ["3:07 a.m. I watched you eat", "It's 3 a.m. and I saw everything: you ate", "3:12 a.m. — yes, I was on. You ate"]
 CLOSERS = [
